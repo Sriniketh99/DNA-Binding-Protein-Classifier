@@ -1,0 +1,17 @@
+# Ignore heavy dataset files
+data.csv
+data1.csv
+data2.csv
+data3.csv
+dataset_1_bert_master.csv
+dataset_3_normal_bert_master.csv
+dataset_TRUE_roberta.csv
+final_ml_dataset_focused_with_seq.csv
+blast_results.tsv
+
+# Python environment artifacts
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
